@@ -9,8 +9,7 @@
 
 # Outrun API examples
 
-**One OpenAI-compatible API key for 96 AI models: GPT, Claude, Gemini, Grok, DeepSeek, GLM,
-Kimi, Qwen, MiniMax, uncensored and abliterated LLMs, plus image, video and speech models.**
+**One OpenAI-compatible API key for 100+ text, image and video models: GPT, Claude, Gemini, Grok, DeepSeek, GLM, Kimi, Qwen, MiniMax, plus image, video and speech models.**
 
 Outrun is a prepaid AI API. You top up one USD balance, and every request is billed per use at
 a published per-token (or per-image, per-second) rate. This repo has copy-paste examples and
@@ -24,8 +23,8 @@ Auth:      Authorization: Bearer $OUTRUN_API_KEY
 - Works with the official OpenAI SDKs (Chat Completions and Responses), the Anthropic Messages
   API for Claude model IDs, and the Gemini native format.
 - The model ID you send is the model that answers.
-- Prices: [outrun.to/model/](https://outrun.to/model/?utm_source=github&utm_medium=repo&utm_campaign=examples)
-  (every model, its billed price, context and setup values).
+- Live catalog (100+ models): [outrun.to/model/](https://outrun.to/model/?utm_source=github&utm_medium=repo&utm_campaign=examples)
+- Prices: [outrun.to/pricing](https://outrun.to/pricing?utm_source=github&utm_medium=repo&utm_campaign=examples)
 - Docs: [outrun.to/docs/](https://outrun.to/docs/?utm_source=github&utm_medium=repo&utm_campaign=examples)
 
 ## Quick start
@@ -77,7 +76,8 @@ console.log(resp.choices[0].message.content);
 ```
 
 Change only `model` to switch between GPT, Claude, Gemini, Grok, DeepSeek, GLM, Kimi, Qwen,
-MiniMax and the uncensored models. All IDs are in [CATALOG.md](CATALOG.md).
+MiniMax and the uncensored models. All IDs are in [CATALOG.md](CATALOG.md) and the
+[live catalog](https://outrun.to/model/?utm_source=github&utm_medium=repo&utm_campaign=examples).
 
 > The examples set `max_retries=0`: every request is billed, so if a request is interrupted,
 > check Activity in your dashboard before you send it again.
@@ -119,21 +119,22 @@ The docs also cover Gemini CLI, Grok Build CLI, the Codex desktop app and Zo Com
 | --- | --- | --- |
 | OpenAI GPT | `gpt-6.1-sol`, `gpt-6-astra`, `gpt-5.6-sol` | [GPT API](https://outrun.to/gpt-api?utm_source=github&utm_medium=repo&utm_campaign=examples) |
 | Anthropic Claude | `claude-opus-5-5`, `claude-sonnet-5`, `claude-haiku-5-5` | [Claude API](https://outrun.to/claude-api?utm_source=github&utm_medium=repo&utm_campaign=examples) |
-| Google Gemini | `gemini-3.8-flash`, `gemini-3.1-pro-preview` | [Gemini API](https://outrun.to/gemini-api?utm_source=github&utm_medium=repo&utm_campaign=examples) |
+| Google Gemini | `gemini-3.8-flash`, `gemini-4-argon` | [Gemini API](https://outrun.to/gemini-api?utm_source=github&utm_medium=repo&utm_campaign=examples) |
 | xAI Grok | `grok-4.7` | [Grok API](https://outrun.to/grok-api?utm_source=github&utm_medium=repo&utm_campaign=examples) |
 | DeepSeek | `deepseek-v4-pro`, `deepseek-v4.1-flash` | [DeepSeek API](https://outrun.to/deepseek-api?utm_source=github&utm_medium=repo&utm_campaign=examples) |
 | Zhipu GLM | `glm-5.3`, `glm-5.3-flash` | [GLM API](https://outrun.to/glm-api?utm_source=github&utm_medium=repo&utm_campaign=examples) |
 | Moonshot Kimi | `kimi-k3.1-pro`, `kimi-k3` | [Kimi API](https://outrun.to/kimi-api?utm_source=github&utm_medium=repo&utm_campaign=examples) |
 | Alibaba Qwen | `qwen3.8-max`, `qwen3.8-flash`, `qwen3.7-plus` | [Qwen API](https://outrun.to/qwen-api?utm_source=github&utm_medium=repo&utm_campaign=examples) |
 | MiniMax | `MiniMax-M3` | [MiniMax API](https://outrun.to/minimax-api?utm_source=github&utm_medium=repo&utm_campaign=examples) |
-| Uncensored and abliterated | `glm-5.3-abliterated`, `glm-5.3-uncensored`, `deepseek-v4-pro-uncensored` | [Uncensored AI API](https://outrun.to/uncensored-ai-api?utm_source=github&utm_medium=repo&utm_campaign=examples) |
+| Uncensored and abliterated | `glm-5.3-abliterated`, `glm-5.3-uncensored` | [Uncensored AI API](https://outrun.to/uncensored-ai-api?utm_source=github&utm_medium=repo&utm_campaign=examples) |
 | Image | `gemini-3-pro-image`, `gpt-image-2`, `grok-imagine-image` | [Image setup](https://outrun.to/docs/setup/images?utm_source=github&utm_medium=repo&utm_campaign=examples) |
 | Video and speech | `veo-3.1`, `seedance-2.5-720p`, `gemini-3.1-tts` | [All models](https://outrun.to/model/?utm_source=github&utm_medium=repo&utm_campaign=examples) |
 
-Model IDs are case-sensitive. The full, current list is in [CATALOG.md](CATALOG.md),
+Model IDs are case-sensitive. The full, current list is in [CATALOG.md](CATALOG.md)
+and the [live catalog](https://outrun.to/model/?utm_source=github&utm_medium=repo&utm_campaign=examples),
 regenerated from the public feed `https://api.outrun.to/pricing` by
-[`scripts/update_catalog.py`](scripts/update_catalog.py). Prices are kept out of this repo
-so they can't go stale; the model pages always show the billed rate.
+[`scripts/update_catalog.py`](scripts/update_catalog.py). Current rates are on
+[outrun.to/pricing](https://outrun.to/pricing?utm_source=github&utm_medium=repo&utm_campaign=examples).
 
 ## FAQ
 
